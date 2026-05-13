@@ -1,0 +1,92 @@
+# World actor - based on cnc world structure
+^BaseWorld:
+	ScreenMap:
+	ActorMap:
+	Selection:
+	ControlGroups:
+	MusicPlaylist:
+	DebugVisualizations:
+	PaletteFromRGBA@terrain:
+		Name: terrain
+		R: 128
+		G: 128
+		B: 128
+		A: 255
+	PaletteFromRGBA@cursor:
+		Name: cursor
+		R: 255
+		G: 255
+		B: 255
+		A: 255
+	PaletteFromRGBA@player:
+		Name: player
+		R: 200
+		G: 200
+		B: 200
+		A: 255
+	TerrainRenderer:
+	TerrainGeometryOverlay:
+	Locomotor@FOOT:
+		Name: foot
+		Crushes: crate
+		SharesCell: true
+		TerrainSpeeds:
+			Clear: 100
+			Road: 111
+			Oil: 78
+			Water: 78
+	Locomotor@WHEELED:
+		Name: wheeled
+		Crushes: crate
+		TerrainSpeeds:
+			Clear: 100
+			Road: 125
+			Oil: 63
+			Water: 63
+	Locomotor@TRACKED:
+		Name: tracked
+		Crushes: crate, infantry
+		TerrainSpeeds:
+			Clear: 100
+			Road: 125
+			Oil: 88
+			Water: 88
+	PathFinder:
+		HeuristicWeightPercentage: 125
+	BuildingInfluence:
+	ResourceLayer:
+		ResourceTypes:
+			Oil:
+				ResourceIndex: 1
+				TerrainType: Oil
+				AllowedTerrainTypes: Clear, Road
+				MaxDensity: 10
+			Water:
+				ResourceIndex: 2
+				TerrainType: Water
+				AllowedTerrainTypes: Clear
+				MaxDensity: 8
+	SpawnStartingUnits:
+	MapBuildRadius:
+		AllyBuildRadiusCheckboxEnabled: true
+
+World:
+	Inherits: ^BaseWorld
+	Faction@Survivors:
+		Name: Survivors
+		InternalName: survivors
+		Side: Human
+		Description: Bunker-Technologie, konventionelle Waffen.
+		Selectable: true
+	Faction@Cyborgs:
+		Name: Cyborgs
+		InternalName: cyborgs
+		Side: Machine
+		Description: Self-Repair, Energieschilde. Starke Einzeleinheiten.
+		Selectable: true
+	Faction@Evolved:
+		Name: Evolved
+		InternalName: evolved
+		Side: Mutant
+		Description: Billige Schwarm-Einheiten, Rituale als Upgrades.
+		Selectable: true

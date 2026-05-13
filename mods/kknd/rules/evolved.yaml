@@ -1,0 +1,144 @@
+# ============================================
+# EVOLVED FACTION - Mutants
+# Spielstil: Schwarm, Rush, Überrennen
+# Stärken: Billig, schnelle Produktion, Tiere
+# Schwächen: Schwache Einzeleinheiten, Wasser
+# ============================================
+
+# --- INFANTRY ---
+
+EVO_SAVAGE:
+	Inherits: ^Soldier
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: evo_nest
+		Description: Billiger Nahkämpfer. Stärke in der Masse.
+	Valued:
+		Cost: 60
+	Tooltip:
+		Name: Savage
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 65
+	Armament:
+		Weapon: Club
+		LocalOffset: 0,0,200
+
+EVO_SPITTER:
+	Inherits: ^Soldier
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 20
+		Prerequisites: evo_nest
+		Description: Spuckt Säure auf Entfernung.
+	Valued:
+		Cost: 120
+	Tooltip:
+		Name: Acid Spitter
+	Health:
+		HP: 7000
+	Mobile:
+		Speed: 55
+	Armament:
+		Weapon: AcidSpit
+		LocalOffset: 0,0,400
+
+EVO_SHAMAN:
+	Inherits: ^Soldier
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: evo_nest, evo_altar
+		Description: Heilt verbündete Einheiten in der Nähe.
+	Valued:
+		Cost: 300
+	Tooltip:
+		Name: Shaman
+	Health:
+		HP: 5000
+	Mobile:
+		Speed: 45
+
+# --- BEASTS (mutierte Tiere als Fahrzeuge) ---
+
+EVO_SCORPION:
+	Inherits: ^Vehicle
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: evo_beastpen
+		Description: Schneller mutierter Skorpion. Gift-Angriff.
+	Valued:
+		Cost: 350
+	Tooltip:
+		Name: Giant Scorpion
+	Health:
+		HP: 18000
+	Mobile:
+		Locomotor: foot
+		Speed: 90
+	Armament:
+		Weapon: PoisonSting
+	RevealsShroud:
+		Range: 8c0
+
+EVO_BEETLE:
+	Inherits: ^Vehicle
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: evo_beastpen
+		Description: Gepanzerter Käfer. Langsam aber robust.
+	Valued:
+		Cost: 600
+	Tooltip:
+		Name: War Beetle
+	Health:
+		HP: 45000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Locomotor: tracked
+		Speed: 45
+	Armament:
+		Weapon: AcidSpray
+
+EVO_WORM:
+	Inherits: ^Vehicle
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 30
+		Prerequisites: evo_beastpen, evo_altar
+		Description: Riesenwurm. Verschlingt Infanterie.
+	Valued:
+		Cost: 1000
+	Tooltip:
+		Name: Sand Worm
+	Health:
+		HP: 55000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Locomotor: tracked
+		Speed: 30
+	Armament:
+		Weapon: Devour
+
+EVO_HARVESTER:
+	Inherits: ^Harvester
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 5
+		Prerequisites: evo_refinery
+		Description: Mutierter Lastkäfer. Sammelt Ressourcen.
+	Valued:
+		Cost: 800
+	Tooltip:
+		Name: Beast of Burden
+	Health:
+		HP: 30000
+	Mobile:
+		Locomotor: wheeled
+		Speed: 50

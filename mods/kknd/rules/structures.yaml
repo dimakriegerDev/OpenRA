@@ -1,0 +1,328 @@
+# ============================================
+# STRUCTURES - All Factions
+# ============================================
+
+# --- SURVIVORS BUILDINGS ---
+
+SURV_HQ:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 0
+		Prerequisites:
+		Factions: survivors
+		Description: Hauptquartier. Baut Gebäude.
+	Valued:
+		Cost: 3000
+	Tooltip:
+		Name: Command Bunker
+	Health:
+		HP: 200000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	Production:
+		Produces: Building
+	ProvidesPrerequisite:
+		Prerequisite: surv_hq
+	RevealsShroud:
+		Range: 10c0
+
+SURV_BARRACKS:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 10
+		Prerequisites: surv_hq
+		Factions: survivors
+		Description: Bildet Infanterie aus.
+	Valued:
+		Cost: 300
+	Tooltip:
+		Name: Barracks
+	Health:
+		HP: 80000
+	Building:
+		Footprint: xx x_
+		Dimensions: 2,2
+	Production:
+		Produces: Infantry
+	ProvidesPrerequisite:
+		Prerequisite: surv_barracks
+
+SURV_FACTORY:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 20
+		Prerequisites: surv_hq, surv_barracks
+		Factions: survivors
+		Description: Produziert Fahrzeuge.
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: War Factory
+	Health:
+		HP: 150000
+	Building:
+		Footprint: xxx xxx
+		Dimensions: 3,2
+	Production:
+		Produces: Vehicle
+	ProvidesPrerequisite:
+		Prerequisite: surv_factory
+
+SURV_REFINERY:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 5
+		Prerequisites: surv_hq
+		Factions: survivors
+		Description: Verarbeitet Ressourcen. Spawnt Harvester.
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: Refinery
+	Health:
+		HP: 120000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	StoresResources:
+		Capacity: 28
+		Resources: oil, water
+	ProvidesPrerequisite:
+		Prerequisite: surv_refinery
+
+SURV_TECHCENTER:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 30
+		Prerequisites: surv_factory
+		Factions: survivors
+		Description: Schaltet fortgeschrittene Einheiten frei.
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: Tech Center
+	Health:
+		HP: 100000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	ProvidesPrerequisite:
+		Prerequisite: surv_techcenter
+
+# --- CYBORG BUILDINGS ---
+
+CYBER_NEXUS:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 0
+		Prerequisites:
+		Factions: cyborgs
+		Description: Zentraler Knotenpunkt. Baut Gebäude.
+	Valued:
+		Cost: 3000
+	Tooltip:
+		Name: Cyber Nexus
+	Health:
+		HP: 220000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	Production:
+		Produces: Building
+	ProvidesPrerequisite:
+		Prerequisite: cyber_nexus
+	RevealsShroud:
+		Range: 10c0
+
+CYBER_ASSEMBLER:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 10
+		Prerequisites: cyber_nexus
+		Factions: cyborgs
+		Description: Assembliert Cyborg-Einheiten.
+	Valued:
+		Cost: 400
+	Tooltip:
+		Name: Assembler
+	Health:
+		HP: 90000
+	Building:
+		Footprint: xx x_
+		Dimensions: 2,2
+	Production:
+		Produces: Infantry
+	ProvidesPrerequisite:
+		Prerequisite: cyber_assembler
+
+CYBER_FACTORY:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 20
+		Prerequisites: cyber_nexus, cyber_assembler
+		Factions: cyborgs
+		Description: Produziert schwere Maschinen.
+	Valued:
+		Cost: 1800
+	Tooltip:
+		Name: Machine Works
+	Health:
+		HP: 160000
+	Building:
+		Footprint: xxx xxx
+		Dimensions: 3,2
+	Production:
+		Produces: Vehicle
+	ProvidesPrerequisite:
+		Prerequisite: cyber_factory
+
+CYBER_REFINERY:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 5
+		Prerequisites: cyber_nexus
+		Factions: cyborgs
+		Description: Verarbeitet Ressourcen.
+	Valued:
+		Cost: 1600
+	Tooltip:
+		Name: Processing Hub
+	Health:
+		HP: 130000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	StoresResources:
+		Capacity: 28
+		Resources: oil, water
+	ProvidesPrerequisite:
+		Prerequisite: cyber_refinery
+
+CYBER_UPGRADEBAY:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 30
+		Prerequisites: cyber_factory
+		Factions: cyborgs
+		Description: Schaltet Elite-Einheiten frei.
+	Valued:
+		Cost: 2000
+	Tooltip:
+		Name: Upgrade Bay
+	Health:
+		HP: 100000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	ProvidesPrerequisite:
+		Prerequisite: cyber_upgradebay
+
+# --- EVOLVED BUILDINGS ---
+
+EVO_NEST:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 0
+		Prerequisites:
+		Factions: evolved
+		Description: Organisches Zentrum. Baut Strukturen.
+	Valued:
+		Cost: 2500
+	Tooltip:
+		Name: Hive Nest
+	Health:
+		HP: 180000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	Production:
+		Produces: Building, Infantry
+	ProvidesPrerequisite:
+		Prerequisite: evo_nest
+	RevealsShroud:
+		Range: 10c0
+	ChangesHealth:
+		Step: 20
+		Delay: 100
+		StartIfBelow: 50
+
+EVO_BEASTPEN:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 20
+		Prerequisites: evo_nest
+		Factions: evolved
+		Description: Züchtet mutierte Kreaturen.
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: Beast Pen
+	Health:
+		HP: 100000
+	Building:
+		Footprint: xxx xx_
+		Dimensions: 3,2
+	Production:
+		Produces: Vehicle
+	ProvidesPrerequisite:
+		Prerequisite: evo_beastpen
+
+EVO_REFINERY:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 5
+		Prerequisites: evo_nest
+		Factions: evolved
+		Description: Organische Verarbeitung von Ressourcen.
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: Absorption Pool
+	Health:
+		HP: 100000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	StoresResources:
+		Capacity: 28
+		Resources: oil, water
+	ProvidesPrerequisite:
+		Prerequisite: evo_refinery
+	ChangesHealth:
+		Step: 10
+		Delay: 100
+		StartIfBelow: 40
+
+EVO_ALTAR:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 30
+		Prerequisites: evo_beastpen
+		Factions: evolved
+		Description: Rituale schalten Upgrades frei.
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: Ritual Altar
+	Health:
+		HP: 80000
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	ProvidesPrerequisite:
+		Prerequisite: evo_altar

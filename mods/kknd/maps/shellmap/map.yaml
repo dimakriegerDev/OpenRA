@@ -1,0 +1,31 @@
+MapFormat: 12
+
+RequiresMod: kknd
+
+Title: KKND Shellmap
+
+Author: KKND Team
+
+Tileset: DEFAULT
+
+MapSize: 5,5
+
+Bounds: 1,1,1,1
+
+Visibility: Shellmap
+
+Categories: Shellmap
+
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Faction: Random
+
+Actors:
+
+Rules:
+	World:
+		-SpawnStartingUnits:
+		-MapBuildRadius:

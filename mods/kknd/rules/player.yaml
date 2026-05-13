@@ -1,0 +1,32 @@
+# Player actor - attached to each player in the game
+Player:
+	PlayerResources:
+		DefaultCash: 5000
+		SelectableCash: 2500, 5000, 10000, 20000
+		ResourceValues:
+			oil: 100
+			water: 50
+	Shroud:
+		FogCheckboxEnabled: true
+		ExploredMapCheckboxEnabled: false
+	TechTree:
+	ClassicProductionQueue@Building:
+		Type: Building
+		DisplayOrder: 0
+		LowPowerModifier: 200
+		ReadyTextNotification: notification-construction-complete
+	ClassicProductionQueue@Infantry:
+		Type: Infantry
+		DisplayOrder: 1
+		LowPowerModifier: 150
+		ReadyTextNotification: notification-unit-ready
+	ClassicProductionQueue@Vehicle:
+		Type: Vehicle
+		DisplayOrder: 2
+		LowPowerModifier: 150
+		ReadyTextNotification: notification-unit-ready
+	DamageNotifier:
+		ValidTargets: Structure
+	ConquestVictoryConditions:
+	PlaceBuilding:
+	PlayerStatistics:

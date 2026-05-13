@@ -1,0 +1,59 @@
+# Energy/Plasma weapons (Cyborgs)
+
+PlasmaPistol:
+	ReloadDelay: 10
+	Range: 5c0
+	Projectile: Bullet
+		Speed: 600
+	Warhead@1Dam: SpreadDamage
+		Spread: 128
+		Damage: 2000
+		Versus:
+			None: 100
+			Light: 80
+			Heavy: 60
+		DamageTypes: BulletDeath
+
+PlasmaClaw:
+	ReloadDelay: 18
+	Range: 1c512
+	Projectile: Bullet
+		Speed: 9999
+	Warhead@1Dam: SpreadDamage
+		Spread: 0
+		Damage: 5000
+		Versus:
+			None: 120
+			Light: 100
+			Heavy: 80
+		DamageTypes: BulletDeath
+
+PlasmaRifle:
+	ReloadDelay: 12
+	Range: 6c0
+	Projectile: Bullet
+		Speed: 700
+	Warhead@1Dam: SpreadDamage
+		Spread: 200
+		Damage: 3000
+		Versus:
+			None: 100
+			Light: 100
+			Heavy: 80
+		DamageTypes: BulletDeath
+
+HeavyPlasma:
+	ReloadDelay: 40
+	Range: 7c0
+	Projectile: Bullet
+		Speed: 500
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 8000
+		Versus:
+			None: 100
+			Light: 100
+			Heavy: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch

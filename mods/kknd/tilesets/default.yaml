@@ -1,0 +1,40 @@
+General:
+	Name: Default
+	Id: DEFAULT
+	SheetSize: 512
+	EnableDepth: false
+	HeightDebugColors: 00FF00, FFFF00, FF0000
+
+Terrain:
+	TerrainType@Clear:
+		Type: Clear
+		AcceptsSmudgeType: Scorch
+		Color: 80A060
+	TerrainType@Road:
+		Type: Road
+		AcceptsSmudgeType: Scorch
+		Color: 808080
+	TerrainType@Oil:
+		Type: Oil
+		Color: 202020
+	TerrainType@Water:
+		Type: Water
+		Color: 4040FF
+
+Templates:
+	Template@0:
+		Id: 0
+		Size: 1,1
+		Images: clear
+		Frames: 0
+		Categories: Terrain
+		Tiles:
+			0: Clear
+	Template@1:
+		Id: 1
+		Size: 1,1
+		Images: road
+		Frames: 0
+		Categories: Road
+		Tiles:
+			0: Road

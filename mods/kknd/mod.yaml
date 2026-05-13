@@ -1,0 +1,208 @@
+Metadata:
+	Title: KKND - Krush Kill 'n' Destroy
+	Version: {DEV_VERSION}
+	Website: https://github.com/dimakriegerDev/OpenRA
+	WindowTitle: KKND Browser RTS Prototype
+
+PackageFormats:
+
+FileSystem: DefaultFileSystem
+	Packages:
+		^EngineDir
+		$kknd: kknd
+		^EngineDir|mods/common: common
+		kknd|bits
+
+MapFolders:
+	kknd|maps: System
+	~^SupportDir|maps/kknd/{DEV_VERSION}: User
+
+Rules:
+	kknd|rules/player.yaml
+	kknd|rules/world.yaml
+	kknd|rules/defaults.yaml
+	kknd|rules/survivors.yaml
+	kknd|rules/cyborgs.yaml
+	kknd|rules/evolved.yaml
+	kknd|rules/structures.yaml
+
+Sequences:
+	kknd|sequences/defaults.yaml
+
+Weapons:
+	kknd|weapons/ballistics.yaml
+	kknd|weapons/energy.yaml
+
+Cursors:
+	kknd|cursors.yaml
+
+Chrome:
+	kknd|chrome.yaml
+
+Assemblies: OpenRA.Mods.Common.dll
+
+ChromeLayout:
+	common|chrome/ingame.yaml
+	common|chrome/ingame-chat.yaml
+	common|chrome/ingame-transients.yaml
+	common|chrome/mainmenu.yaml
+	common|chrome/mainmenu-prompts.yaml
+	common|chrome/settings.yaml
+	common|chrome/tooltips.yaml
+	common|chrome/lobby.yaml
+	common|chrome/lobby-players.yaml
+	common|chrome/lobby-options.yaml
+	common|chrome/lobby-mappreview.yaml
+	common|chrome/lobby-servers.yaml
+	common|chrome/lobby-kickdialogs.yaml
+	common|chrome/lobby-music.yaml
+	common|chrome/connection.yaml
+	common|chrome/text-notifications.yaml
+	common|chrome/dropdowns.yaml
+	common|chrome/color-picker.yaml
+	common|chrome/map-chooser.yaml
+	common|chrome/multiplayer-browser.yaml
+	common|chrome/multiplayer-browserpanels.yaml
+	common|chrome/multiplayer-createserver.yaml
+	common|chrome/multiplayer-directconnect.yaml
+	common|chrome/confirmation-dialogs.yaml
+	common|chrome/settings-display.yaml
+	common|chrome/settings-audio.yaml
+	common|chrome/settings-input.yaml
+	common|chrome/settings-gameplay.yaml
+	common|chrome/settings-hotkeys.yaml
+	common|chrome/settings-advanced.yaml
+	common|chrome/ingame-menu.yaml
+	common|chrome/ingame-debug.yaml
+	common|chrome/ingame-debuginfo.yaml
+	common|chrome/ingame-info.yaml
+	common|chrome/ingame-infochat.yaml
+	common|chrome/ingame-infostats.yaml
+	common|chrome/ingame-infoscripterror.yaml
+	common|chrome/ingame-info-lobby-options.yaml
+	common|chrome/credits.yaml
+	common|chrome/musicplayer.yaml
+	common|chrome/playerprofile.yaml
+	common|chrome/replaybrowser.yaml
+	common|chrome/gamesave-browser.yaml
+	common|chrome/gamesave-loading.yaml
+	common|chrome/load-game-browser.yaml
+	common|chrome/editor.yaml
+	common|chrome/assetbrowser.yaml
+	common|chrome/ingame-debug-hpf.yaml
+
+FluentMessages:
+	common|fluent/common.ftl
+	common|fluent/hotkeys.ftl
+	common|fluent/rules.ftl
+	kknd|fluent/kknd.ftl
+
+Voices:
+	kknd|audio/voices.yaml
+
+Notifications:
+	kknd|audio/notifications.yaml
+
+Music:
+	kknd|audio/music.yaml
+
+Hotkeys:
+	common|hotkeys/game.yaml
+	common|hotkeys/observer.yaml
+	common|hotkeys/production-common.yaml
+	common|hotkeys/viewport.yaml
+	common|hotkeys/chat.yaml
+	common|hotkeys/control-groups.yaml
+
+LoadScreen: BlankLoadScreen
+
+ServerTraits:
+	LobbyCommands
+	SkirmishLogic
+	PlayerPinger
+	MasterServerPinger
+
+ChromeMetrics:
+	common|metrics.yaml
+
+Fonts:
+	Tiny:
+		Font: common|FreeSans.ttf
+		Size: 10
+		Ascender: 8
+	TinyBold:
+		Font: common|FreeSansBold.ttf
+		Size: 10
+		Ascender: 8
+	Small:
+		Font: common|FreeSans.ttf
+		Size: 12
+		Ascender: 9
+	Regular:
+		Font: common|FreeSans.ttf
+		Size: 14
+		Ascender: 11
+	Bold:
+		Font: common|FreeSansBold.ttf
+		Size: 14
+		Ascender: 11
+	MediumBold:
+		Font: common|FreeSansBold.ttf
+		Size: 18
+		Ascender: 14
+	BigBold:
+		Font: common|FreeSansBold.ttf
+		Size: 24
+		Ascender: 18
+	Title:
+		Font: common|FreeSansBold.ttf
+		Size: 32
+		Ascender: 24
+
+MapGrid:
+	Type: Rectangular
+
+DefaultOrderGenerator: UnitOrderGenerator
+
+SupportsMapsFrom: kknd
+
+SoundFormats: Wav
+
+SpriteFormats: PngSheet
+
+TileSets:
+	kknd|tilesets/default.yaml
+
+VideoFormats:
+
+TerrainFormat: DefaultTerrain
+
+SpriteSequenceFormat: DefaultSpriteSequence
+
+GameSpeeds:
+	DefaultSpeed: default
+	Speeds:
+		slowest:
+			Name: options-game-speed.slowest
+			Timestep: 80
+			OrderLatency: 2
+		slower:
+			Name: options-game-speed.slower
+			Timestep: 50
+			OrderLatency: 3
+		default:
+			Name: options-game-speed.normal
+			Timestep: 40
+			OrderLatency: 3
+		fast:
+			Name: options-game-speed.fast
+			Timestep: 35
+			OrderLatency: 4
+		faster:
+			Name: options-game-speed.faster
+			Timestep: 30
+			OrderLatency: 4
+		fastest:
+			Name: options-game-speed.fastest
+			Timestep: 20
+			OrderLatency: 6

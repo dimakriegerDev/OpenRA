@@ -1,0 +1,157 @@
+# ============================================
+# CYBORGS FACTION - Machines
+# Spielstil: Aggressiv, Push, Elite-Einheiten
+# Stärken: Self-Repair, Energieschilde, stark
+# Schwächen: Teuer, wenige Einheiten
+# ============================================
+
+# --- INFANTRY ---
+
+CYBER_DRONE:
+	Inherits: ^Soldier
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 10
+		Prerequisites: cyber_nexus
+		Description: Leichter Kampf-Cyborg.
+	Valued:
+		Cost: 150
+	Tooltip:
+		Name: Combat Drone
+	Health:
+		HP: 12000
+	Mobile:
+		Speed: 55
+	Armament:
+		Weapon: PlasmaPistol
+		LocalOffset: 0,0,400
+	ChangesHealth:
+		Step: 3
+		PercentageStep: 0
+		Delay: 50
+		StartIfBelow: 60
+		DamageCooldown: 100
+
+CYBER_REAPER:
+	Inherits: ^Soldier
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 20
+		Prerequisites: cyber_nexus, cyber_upgradebay
+		Description: Schwerer Nahkampf-Cyborg mit Self-Repair.
+	Valued:
+		Cost: 400
+	Tooltip:
+		Name: Reaper
+	Health:
+		HP: 25000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 40
+	Armament:
+		Weapon: PlasmaClaw
+		LocalOffset: 0,0,200
+	ChangesHealth:
+		Step: 8
+		PercentageStep: 0
+		Delay: 30
+		StartIfBelow: 80
+		DamageCooldown: 120
+
+CYBER_TECHNICIAN:
+	Inherits: ^Soldier
+	Buildable:
+		Queue: Infantry
+		BuildPaletteOrder: 30
+		Prerequisites: cyber_nexus
+		Description: Repariert Fahrzeuge und Gebäude.
+	Valued:
+		Cost: 600
+	Tooltip:
+		Name: Technician
+	Health:
+		HP: 8000
+	Mobile:
+		Speed: 50
+
+# --- VEHICLES ---
+
+CYBER_STRIKER:
+	Inherits: ^Vehicle
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 10
+		Prerequisites: cyber_factory
+		Description: Schneller Angriffs-Hover.
+	Valued:
+		Cost: 600
+	Tooltip:
+		Name: Striker
+	Health:
+		HP: 25000
+	Mobile:
+		Speed: 95
+	Armament:
+		Weapon: PlasmaRifle
+	ChangesHealth:
+		Step: 5
+		PercentageStep: 0
+		Delay: 40
+		StartIfBelow: 70
+		DamageCooldown: 80
+
+CYBER_TITAN:
+	Inherits: ^Vehicle
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 20
+		Prerequisites: cyber_factory, cyber_upgradebay
+		Description: Schwerer Kampfläufer. Extrem stark aber langsam.
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: Titan Walker
+	Health:
+		HP: 60000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Locomotor: tracked
+		Speed: 35
+	Armament@PRIMARY:
+		Weapon: HeavyPlasma
+	Armament@SECONDARY:
+		Weapon: PlasmaRifle
+		LocalOffset: 200,0,600
+	ChangesHealth:
+		Step: 10
+		PercentageStep: 0
+		Delay: 40
+		StartIfBelow: 80
+		DamageCooldown: 150
+
+CYBER_HARVESTER:
+	Inherits: ^Harvester
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 5
+		Prerequisites: cyber_refinery
+		Description: Sammelt Öl und Wasser. Repariert sich selbst.
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: Collector
+	Health:
+		HP: 40000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Locomotor: wheeled
+		Speed: 55
+	ChangesHealth:
+		Step: 5
+		PercentageStep: 0
+		Delay: 60
+		StartIfBelow: 50
+		DamageCooldown: 200

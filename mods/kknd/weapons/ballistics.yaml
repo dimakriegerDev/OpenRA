@@ -1,0 +1,157 @@
+# Conventional weapons (Survivors)
+
+Rifle:
+	ReloadDelay: 8
+	Range: 5c0
+	Report: gun1.aud
+	Projectile: Bullet
+		Speed: 600
+	Warhead@1Dam: SpreadDamage
+		Spread: 128
+		Damage: 1500
+		Versus:
+			None: 100
+			Light: 50
+			Heavy: 25
+		DamageTypes: BulletDeath
+
+MachineGun:
+	ReloadDelay: 5
+	Range: 5c512
+	Report: gun2.aud
+	Projectile: Bullet
+		Speed: 700
+	Warhead@1Dam: SpreadDamage
+		Spread: 128
+		Damage: 1200
+		Versus:
+			None: 100
+			Light: 60
+			Heavy: 30
+		DamageTypes: BulletDeath
+
+Grenade:
+	ReloadDelay: 40
+	Range: 4c512
+	Report: grenade.aud
+	Projectile: Bullet
+		Speed: 300
+		LaunchAngle: 62
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 5000
+		Versus:
+			None: 100
+			Light: 80
+			Heavy: 60
+		DamageTypes: ExplosionDeath
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+
+TankCannon:
+	ReloadDelay: 30
+	Range: 6c0
+	Report: cannon.aud
+	Projectile: Bullet
+		Speed: 500
+	Warhead@1Dam: SpreadDamage
+		Spread: 256
+		Damage: 6000
+		Versus:
+			None: 120
+			Light: 100
+			Heavy: 80
+		DamageTypes: ExplosionDeath
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+
+ArtilleryShell:
+	ReloadDelay: 80
+	Range: 12c0
+	MinRange: 3c0
+	Report: artillery.aud
+	Projectile: Bullet
+		Speed: 300
+		LaunchAngle: 62
+	Warhead@1Dam: SpreadDamage
+		Spread: 1024
+		Damage: 10000
+		Versus:
+			None: 100
+			Light: 100
+			Heavy: 80
+		DamageTypes: ExplosionDeath
+	Warhead@2Smu: LeaveSmudge
+		SmudgeType: Scorch
+
+# Evolved melee/organic weapons
+
+Club:
+	ReloadDelay: 15
+	Range: 1c256
+	Projectile: Bullet
+		Speed: 9999
+	Warhead@1Dam: SpreadDamage
+		Spread: 0
+		Damage: 2000
+		Versus:
+			None: 100
+			Light: 60
+			Heavy: 40
+		DamageTypes: BulletDeath
+
+AcidSpit:
+	ReloadDelay: 20
+	Range: 4c512
+	Projectile: Bullet
+		Speed: 400
+	Warhead@1Dam: SpreadDamage
+		Spread: 256
+		Damage: 2500
+		Versus:
+			None: 100
+			Light: 100
+			Heavy: 80
+		DamageTypes: BulletDeath
+
+AcidSpray:
+	ReloadDelay: 35
+	Range: 3c0
+	Projectile: Bullet
+		Speed: 500
+	Warhead@1Dam: SpreadDamage
+		Spread: 768
+		Damage: 4000
+		Versus:
+			None: 120
+			Light: 100
+			Heavy: 60
+		DamageTypes: BulletDeath
+
+PoisonSting:
+	ReloadDelay: 12
+	Range: 2c0
+	Projectile: Bullet
+		Speed: 800
+	Warhead@1Dam: SpreadDamage
+		Spread: 0
+		Damage: 2000
+		Versus:
+			None: 120
+			Light: 80
+			Heavy: 40
+		DamageTypes: BulletDeath
+
+Devour:
+	ReloadDelay: 60
+	Range: 1c512
+	Projectile: Bullet
+		Speed: 9999
+	Warhead@1Dam: SpreadDamage
+		Spread: 0
+		Damage: 15000
+		Versus:
+			None: 200
+			Light: 80
+			Heavy: 40
+		DamageTypes: BulletDeath
