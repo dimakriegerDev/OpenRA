@@ -1,18 +1,16 @@
 # ============================================
 # EVOLVED FACTION - Mutants
-# Spielstil: Schwarm, Rush, Überrennen
-# Stärken: Billig, schnelle Produktion, Tiere
-# Schwächen: Schwache Einzeleinheiten, Wasser
+# Uses mixed sprites as placeholders
 # ============================================
 
-# --- INFANTRY ---
-
 EVO_SAVAGE:
-	Inherits: ^Soldier
+	Inherits: E1
+	-Buildable:
 	Buildable:
 		Queue: Infantry
 		BuildPaletteOrder: 10
 		Prerequisites: evo_nest
+		Factions: evolved, gdi, nod, gdi, nod
 		Description: Billiger Nahkämpfer. Stärke in der Masse.
 	Valued:
 		Cost: 60
@@ -22,16 +20,15 @@ EVO_SAVAGE:
 		HP: 6000
 	Mobile:
 		Speed: 65
-	Armament:
-		Weapon: Club
-		LocalOffset: 0,0,200
 
 EVO_SPITTER:
-	Inherits: ^Soldier
+	Inherits: E3
+	-Buildable:
 	Buildable:
 		Queue: Infantry
 		BuildPaletteOrder: 20
 		Prerequisites: evo_nest
+		Factions: evolved, gdi, nod, gdi, nod
 		Description: Spuckt Säure auf Entfernung.
 	Valued:
 		Cost: 120
@@ -39,37 +36,32 @@ EVO_SPITTER:
 		Name: Acid Spitter
 	Health:
 		HP: 7000
-	Mobile:
-		Speed: 55
-	Armament:
-		Weapon: AcidSpit
-		LocalOffset: 0,0,400
 
 EVO_SHAMAN:
-	Inherits: ^Soldier
+	Inherits: E6
+	-Buildable:
 	Buildable:
 		Queue: Infantry
 		BuildPaletteOrder: 30
 		Prerequisites: evo_nest, evo_altar
-		Description: Heilt verbündete Einheiten in der Nähe.
+		Factions: evolved, gdi, nod, gdi, nod
+		Description: Heilt verbündete Einheiten.
 	Valued:
 		Cost: 300
 	Tooltip:
 		Name: Shaman
 	Health:
 		HP: 5000
-	Mobile:
-		Speed: 45
-
-# --- BEASTS (mutierte Tiere als Fahrzeuge) ---
 
 EVO_SCORPION:
-	Inherits: ^Vehicle
+	Inherits: BGGY
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 10
 		Prerequisites: evo_beastpen
-		Description: Schneller mutierter Skorpion. Gift-Angriff.
+		Factions: evolved, gdi, nod, gdi, nod
+		Description: Schneller mutierter Skorpion.
 	Valued:
 		Cost: 350
 	Tooltip:
@@ -77,19 +69,16 @@ EVO_SCORPION:
 	Health:
 		HP: 18000
 	Mobile:
-		Locomotor: foot
-		Speed: 90
-	Armament:
-		Weapon: PoisonSting
-	RevealsShroud:
-		Range: 8c0
+		Speed: 95
 
 EVO_BEETLE:
-	Inherits: ^Vehicle
+	Inherits: MTNK
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 20
 		Prerequisites: evo_beastpen
+		Factions: evolved, gdi, nod, gdi, nod
 		Description: Gepanzerter Käfer. Langsam aber robust.
 	Valued:
 		Cost: 600
@@ -97,48 +86,19 @@ EVO_BEETLE:
 		Name: War Beetle
 	Health:
 		HP: 45000
-	Armor:
-		Type: Heavy
 	Mobile:
-		Locomotor: tracked
 		Speed: 45
-	Armament:
-		Weapon: AcidSpray
-
-EVO_WORM:
-	Inherits: ^Vehicle
-	Buildable:
-		Queue: Vehicle
-		BuildPaletteOrder: 30
-		Prerequisites: evo_beastpen, evo_altar
-		Description: Riesenwurm. Verschlingt Infanterie.
-	Valued:
-		Cost: 1000
-	Tooltip:
-		Name: Sand Worm
-	Health:
-		HP: 55000
-	Armor:
-		Type: Heavy
-	Mobile:
-		Locomotor: tracked
-		Speed: 30
-	Armament:
-		Weapon: Devour
 
 EVO_HARVESTER:
-	Inherits: ^Harvester
+	Inherits: HARV
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 5
 		Prerequisites: evo_refinery
-		Description: Mutierter Lastkäfer. Sammelt Ressourcen.
+		Factions: evolved, gdi, nod, gdi, nod
+		Description: Mutierter Lastkäfer.
 	Valued:
 		Cost: 800
 	Tooltip:
 		Name: Beast of Burden
-	Health:
-		HP: 30000
-	Mobile:
-		Locomotor: wheeled
-		Speed: 50

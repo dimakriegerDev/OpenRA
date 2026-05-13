@@ -1,0 +1,21 @@
+# Add KKND factions alongside the existing cnc factions
+# We keep gdi/nod so existing maps still work
+World:
+	Faction@survivors:
+		Name: Survivors
+		InternalName: survivors
+		Side: Human
+		Description: Bunker-Technologie, konventionelle Waffen. Hoher Ressourcenverbrauch.
+		Selectable: true
+	Faction@cyborgs:
+		Name: Cyborgs
+		InternalName: cyborgs
+		Side: Machine
+		Description: Self-Repair, Energieschilde. Starke Einzeleinheiten.
+		Selectable: true
+	Faction@evolved:
+		Name: Evolved
+		InternalName: evolved
+		Side: Mutant
+		Description: Billige Schwarm-Einheiten, Rituale als Upgrades.
+		Selectable: true

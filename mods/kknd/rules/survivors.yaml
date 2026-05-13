@@ -1,151 +1,102 @@
 # ============================================
 # SURVIVORS FACTION - Humans
-# Spielstil: Defensiv, Turtle, starke Basis
-# Stärken: Bunker, Mauern, Artillerie
-# Schwächen: Langsam, hoher Ressourcenverbrauch
+# Uses GDI sprites as placeholders
 # ============================================
 
-# --- INFANTRY ---
-
 SURV_RIFLEMAN:
-	Inherits: ^Soldier
+	Inherits: E1
+	-Buildable:
 	Buildable:
 		Queue: Infantry
 		BuildPaletteOrder: 10
 		Prerequisites: surv_barracks
+		Factions: survivors, gdi, gdi
 		Description: Standard-Infanterie mit Gewehr.
 	Valued:
 		Cost: 100
 	Tooltip:
 		Name: Rifleman
-	Health:
-		HP: 8000
-	Mobile:
-		Speed: 50
-	Armament:
-		Weapon: Rifle
-		LocalOffset: 0,0,400
-	RevealsShroud:
-		Range: 6c0
 
 SURV_GRENADIER:
-	Inherits: ^Soldier
+	Inherits: E2
+	-Buildable:
 	Buildable:
 		Queue: Infantry
 		BuildPaletteOrder: 20
 		Prerequisites: surv_barracks
+		Factions: survivors, gdi, gdi
 		Description: Grenadier mit Flächenschaden.
 	Valued:
 		Cost: 200
 	Tooltip:
 		Name: Grenadier
-	Health:
-		HP: 12000
-	Mobile:
-		Speed: 45
-	Armament:
-		Weapon: Grenade
-		LocalOffset: 0,0,400
-		FireDelay: 5
 
 SURV_ENGINEER:
-	Inherits: ^Soldier
+	Inherits: E6
+	-Buildable:
 	Buildable:
 		Queue: Infantry
 		BuildPaletteOrder: 30
 		Prerequisites: surv_barracks, surv_techcenter
-		Description: Kann Gebäude reparieren und feindliche einnehmen.
+		Factions: survivors, gdi, gdi
+		Description: Kann feindliche Gebäude einnehmen.
 	Valued:
 		Cost: 500
 	Tooltip:
 		Name: Engineer
-	Health:
-		HP: 6000
-	Mobile:
-		Speed: 45
-
-# --- VEHICLES ---
 
 SURV_SCOUT:
-	Inherits: ^Vehicle
+	Inherits: BGGY
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 10
 		Prerequisites: surv_factory
+		Factions: survivors, gdi, gdi
 		Description: Schneller Aufklärer.
 	Valued:
 		Cost: 400
 	Tooltip:
 		Name: Scout Buggy
-	Health:
-		HP: 20000
-	Mobile:
-		Speed: 100
-	Armament:
-		Weapon: MachineGun
-	RevealsShroud:
-		Range: 10c0
 
 SURV_TANK:
-	Inherits: ^Vehicle
+	Inherits: MTNK
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 20
 		Prerequisites: surv_factory
+		Factions: survivors, gdi, gdi
 		Description: Mittlerer Kampfpanzer.
 	Valued:
 		Cost: 800
 	Tooltip:
 		Name: Battle Tank
-	Health:
-		HP: 40000
-	Armor:
-		Type: Heavy
-	Mobile:
-		Locomotor: tracked
-		Speed: 65
-	Armament:
-		Weapon: TankCannon
-	RevealsShroud:
-		Range: 7c0
 
 SURV_ARTILLERY:
-	Inherits: ^Vehicle
+	Inherits: MSAM
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 30
 		Prerequisites: surv_factory, surv_techcenter
-		Description: Langstrecken-Artillerie. Langsam aber tödlich.
+		Factions: survivors, gdi, gdi
+		Description: Langstrecken-Raketen.
 	Valued:
 		Cost: 1200
 	Tooltip:
-		Name: Artillery
-	Health:
-		HP: 25000
-	Mobile:
-		Locomotor: tracked
-		Speed: 40
-	Armament:
-		Weapon: ArtilleryShell
-		LocalOffset: 0,-200,600
-	RevealsShroud:
-		Range: 6c0
+		Name: Rocket Launcher
 
 SURV_HARVESTER:
-	Inherits: ^Harvester
+	Inherits: HARV
+	-Buildable:
 	Buildable:
 		Queue: Vehicle
 		BuildPaletteOrder: 5
 		Prerequisites: surv_refinery
-		Description: Sammelt Öl und Wasser.
+		Factions: survivors, gdi, gdi
+		Description: Sammelt Tiberium.
 	Valued:
 		Cost: 1000
 	Tooltip:
 		Name: Harvester
-	Health:
-		HP: 35000
-	Armor:
-		Type: Heavy
-	Mobile:
-		Locomotor: wheeled
-		Speed: 60

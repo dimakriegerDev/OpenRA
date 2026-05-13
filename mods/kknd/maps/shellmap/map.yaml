@@ -6,7 +6,7 @@ Title: KKND Shellmap
 
 Author: KKND Team
 
-Tileset: DEFAULT
+Tileset: DESERT
 
 MapSize: 5,5
 
@@ -28,4 +28,8 @@ Actors:
 Rules:
 	World:
 		-SpawnStartingUnits:
-		-MapBuildRadius:
+		-MapStartingLocations:
+		-CrateSpawner:
+		-AutoSave:
+		MusicPlaylist:
+			DisableWorldSounds: true
